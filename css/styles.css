@@ -1,0 +1,50 @@
+/* Mobile menu background color (Requirement 9) */
+.navbar-collapse {
+  background-color: #f8f8f8; /* A different color for the dropdown menu */
+  text-align: center;
+}
+
+/* Main section style (Requirement 11) */
+#main-content {
+  background-color: #e7e7e7;
+  padding: 15px;
+  margin-top: 20px;
+  /* Forced height to require scrolling */
+  min-height: 1000px; 
+}
+
+/* Optional: spacing for mobile menu links */
+.nav li a {
+  border-bottom: 1px solid #ddd;
+}
+
+/* General style for menu boxes */
+.menu-box {
+  background-color: #999999; /* Background color to distinguish content */
+  border: 1px solid black;
+  margin-bottom: 20px;
+  padding: 10px;
+  position: relative; /* Necessary for precise title positioning */
+  height: 250px; /* Height for testing, or use plenty of text */
+  overflow: hidden;
+}
+
+/* Style for titles inside boxes (Optional) */
+.menu-box h3 {
+  margin-top: 0;
+  padding: 5px;
+  font-weight: bold;
+}
+
+/* Style for interior text */
+.menu-box p {
+  padding: 10px;
+  color: white;
+}
+
+/* Optional: to add some spacing to mobile menu links */
+.navbar-nav li a {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+}
